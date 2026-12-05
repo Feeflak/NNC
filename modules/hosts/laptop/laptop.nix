@@ -18,18 +18,24 @@
       system = "x86_64-linux";
       specialArgs = { inherit inputs; };
       modules = with self.nixosModules; [
-
-        cad
+        music
         ios
+        tf2
+        noctalia
+        scal
         auto_mount
         cs
         zig
         rust
+        py
         c
         js
+        asm
         ocaml
 
-        laptop
+        cad
+        resolve
+        desktop
         hyprland
         audio
         bluetooth
@@ -39,8 +45,8 @@
         #plasma
         nvf
         gui
-        #ctf
-        # docker
+        # ctf
+        docker
         essentials
         flatpak
         zen
@@ -51,7 +57,7 @@
         recording
         stylix
         terminalEnhancements
-        # vm
+        vm
 
         fUser
         nvidia
