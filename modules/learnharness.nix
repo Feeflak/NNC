@@ -8,11 +8,11 @@ let
     }:
     let
       pname = "learnharness";
-      version = "0.7.0";
+      version = "0.9.2";
 
       src = fetchurl {
         url = "https://github.com/amosblomqvist/learnharness/releases/download/v${version}/LearnHarness-${version}-x86_64.AppImage";
-        hash = "sha256:772b5e04d380cbe8a72a75dbff269aeb6a47f4d4452711b1da8059a872067613";
+        hash = "sha256:f7754ed7c2f51ff036db34fe2855c21173b6d7c57d2fc91b14a8253548cce5ae";
       };
 
       appimageContents = appimageTools.extract { inherit pname version src; };

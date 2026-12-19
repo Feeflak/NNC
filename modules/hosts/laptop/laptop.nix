@@ -48,6 +48,7 @@
         steam
         fontsImport
         keyboardFlashing
+        pog
         recording
         stylix
         terminalEnhancements
