@@ -23,7 +23,7 @@ script you want to install\
 1. set what host you want to use
 
 ```bash
-bash ; export host=<desktop/laptop/server>
+bash ; export host=<anl/desktop/laptop/server>
 ```
 
 2. install eaverything:
