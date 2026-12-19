@@ -2,6 +2,13 @@
 
 NewNixConfig
 
+## iso
+use the ventoy with:
+```
+nix-shell -p ventoy-full
+sudo ventoy -i /dev/sda
+```
+
 ## Running My Nvf Config on Other Machines
 
 `nix run --refresh github:FilipRuman/NNC?dir=nvf/selfcontained`
