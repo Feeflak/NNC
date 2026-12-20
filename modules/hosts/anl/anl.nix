@@ -29,7 +29,7 @@
         # zig
         rust
         py
-        # c
+        c
         # js
         # asm
         # ocaml

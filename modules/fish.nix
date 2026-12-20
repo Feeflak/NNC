@@ -56,6 +56,7 @@
               and cleanup
               and nix-store --optimise
               and syncTodo
+              and  cargo build --manifest-path ./utils/recording_tool/Cargo.toml
             '';
           };
           rp.body = ''
