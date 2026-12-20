@@ -17,7 +17,7 @@
     inputs.home-manager.flakeModules.home-manager
   ];
   flake = {
-    nixosConfigurations.laptop = inputs.nixpkgs.lib.nixosSystem {
+    nixosConfigurations.anl = inputs.nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       specialArgs = { inherit inputs; };
       modules = with self.nixosModules; [
@@ -79,13 +79,13 @@
           "com.discordapp.Discord"
         ];
         imports = [
-          inputs.nixosModules.framework-amd-ai-300-series
+          inputs.fw.nixosModules.framework-amd-ai-300-series
           inputs.home-manager.nixosModules.default
         ];
 
         home-manager.users.f = {
           imports = with self.homeModules; [
-            laptop
+            anl
             general
           ];
           home = {
