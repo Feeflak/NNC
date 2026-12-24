@@ -9,5 +9,5 @@ git add '*'
 
 secretspec run --file /etc/nixos/NNC/secretspec.toml --reason "Rebuild NixOS system" -- bash -c '
   sudo -E -H nix run --access-tokens github.com=$GITHUB_TOKEN .#write-flake
-  sudo -E -H nixos-rebuild switch --upgrade --impure --flake .#'"$host"' --option access-tokens "github.com=$GITHUB_TOKEN"
+  sudo -E -H nixos-rebuild switch --accept-flake-config --upgrade --impure --flake .#'"$host"' --option access-tokens "github.com=$GITHUB_TOKEN"
 '
