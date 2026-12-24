@@ -1,12 +1,17 @@
 {
   flake.homeModules.laptop = {
     wayland.windowManager.hyprland.settings = {
-      input = {
+      config.input = {
         sensitivity = 0;
         accel_profile = "flat";
       };
       monitor = [
-        "eDP-1, 1920x1080@240, 0x0, 1"
+        {
+          output = "eDP-1";
+          mode = "1920x1080@240";
+          position = "0x0";
+          scale = 1;
+        }
       ];
     };
   };
