@@ -97,8 +97,19 @@
         };
         home-manager.backupFileExtension = "home-managebak";
 
-        boot.initrd.kernelModules = [ "amdgpu" ];
-        boot.kernelParams = [ "nvidia-drm.modeset=1" ];
+        # nvidia loaded in the initrd so Plymouth gets the 4K mode on the nvidia-driven monitor
+        boot.initrd.kernelModules = [
+          "amdgpu"
+          "nvidia"
+          "nvidia_modeset"
+          "nvidia_uvm"
+          "nvidia_drm"
+        ];
+        boot.kernelParams = [
+          "nvidia-drm.modeset=1"
+          "nvidia-drm.fbdev=1"
+        ];
+        plymouthChase.logoHeight = 800; # 3840x2160
       };
   };
 }

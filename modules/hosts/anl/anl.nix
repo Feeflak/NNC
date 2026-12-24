@@ -101,6 +101,7 @@
 
         boot.initrd.kernelModules = [ "amdgpu" ];
         boot.kernelParams = [ "nvidia-drm.modeset=1" ];
+        plymouthChase.logoHeight = 710; # 2880x1920
       };
   };
 }

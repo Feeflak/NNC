@@ -17,7 +17,6 @@
 
     environment.systemPackages = with pkgs; [
       rofi
-      hyprlock
       hypridle
       # dunst
       # hyprpanel

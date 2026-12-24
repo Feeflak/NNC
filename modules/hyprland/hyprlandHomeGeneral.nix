@@ -21,7 +21,6 @@
       ];
       exec-once = [
         "noctalia"
-        "Hypridle"
         "waypaper --random"
       ];
 
@@ -88,7 +87,7 @@
 
         "Super, G, exec, kitty"
         # "Super, H, exec, rofi -show drun"
-        "Super, X, exec, hyprlock"
+        "Super, X, exec, noctalia msg session lock"
         "Super, V, exec, recording_tool vo"
         "Super, T, exec, recording_tool rec-start"
         "Super SHIFT, T, exec, recording_tool rec-end"
