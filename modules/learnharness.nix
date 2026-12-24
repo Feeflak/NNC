@@ -50,7 +50,7 @@ in
     { pkgs, inputs, ... }:
     {
       environment.systemPackages = [
-        inputs.self.packages.${pkgs.system}.learnharness
+        inputs.self.packages.${pkgs.stdenv.hostPlatform.system}.learnharness
       ];
     };
 }

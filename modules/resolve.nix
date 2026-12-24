@@ -10,7 +10,7 @@
   flake.nixosModules.resolve = { pkgs, ... }: {
     environment.systemPackages = [
       (import inputs.nixpkgs-resolve {
-        system = pkgs.system;
+        system = pkgs.stdenv.hostPlatform.system;
         config.allowUnfree = true;
       }).davinci-resolve
     ];

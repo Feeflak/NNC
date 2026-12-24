@@ -13,7 +13,6 @@
 
       # Enable "Silent boot"
       consoleLogLevel = 3;
-      initrd.verbose = false;
       kernelParams = [
         "quiet"
         "rd.udev.log_level=3"
@@ -24,6 +23,5 @@
       # Spam space when booting to show it anyway
       loader.timeout = 0;
     };
-    boot.initrd.systemd.enable = true;
   };
 }

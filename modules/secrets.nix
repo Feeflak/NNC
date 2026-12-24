@@ -10,7 +10,7 @@
     let
       cfg = config.custom.secrets;
       isImpureEval = builtins.getEnv "PATH" != "";
-      secretspec = inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}.secretspec;
+      secretspec = inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.secretspec;
     in
     {
       options.custom.secrets = {

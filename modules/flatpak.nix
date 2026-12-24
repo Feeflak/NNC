@@ -1,7 +1,6 @@
 {inputs, ...}: {
   flake-file.inputs.nix-flatpak = {
     url = "github:gmodena/nix-flatpak";
-    inputs.nixpkgs.follows = "nixpkgs";
   };
 
   flake.nixosModules.flatpak = {pkgs, ...}: {

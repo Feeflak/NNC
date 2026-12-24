@@ -49,7 +49,7 @@ in
     { pkgs, inputs, ... }:
     {
       environment.systemPackages = [
-        inputs.self.packages.${pkgs.system}.pog
+        inputs.self.packages.${pkgs.stdenv.hostPlatform.system}.pog
       ];
     };
 }

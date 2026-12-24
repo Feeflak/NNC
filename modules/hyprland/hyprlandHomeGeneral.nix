@@ -1,6 +1,7 @@
 {
   flake.homeModules.general = {
     wayland.windowManager.hyprland.enable = true;
+    wayland.windowManager.hyprland.configType = "hyprlang";
     services.hyprpolkitagent.enable = true;
     wayland.windowManager.hyprland.settings = {
       cursor = {

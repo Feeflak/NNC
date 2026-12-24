@@ -3,10 +3,10 @@
 
     services.mpd = {
       enable = true;
-      musicDirectory = "/data/media/music";
 
       # network.startWhenNeeded = true; # systemd feature: only start MPD service upon connection to its socket
       settings = {
+        music_directory = "/data/media/music";
         audio_output = [
           {
             type = "alsa";

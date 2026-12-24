@@ -4,7 +4,7 @@
     let
       myLocalFonts = pkgs.runCommand "my-local-fonts" { } ''
         mkdir -p $out/share/fonts
-        cp /etc/nixos/NNC/fonts/fontFiles/*.{ttf,otf} $out/share/fonts/ || true
+        cp ${./fontFiles}/*.{ttf,otf} $out/share/fonts/
 
       '';
     in

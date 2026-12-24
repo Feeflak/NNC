@@ -41,13 +41,11 @@
             "1091500" = {
               name = "cyberpunk-2077";
               compatTool = "GE-Proton";
-              launchOptions = {
-                env.WINEDLLOVERRIDES = "winmm,version=n,b";
-                args = [
-                  "--launcher-skip"
-                  "-skipStartScreen"
-                ];
-              };
+              env.WINEDLLOVERRIDES = "winmm,version=n,b";
+              args = [
+                "--launcher-skip"
+                "-skipStartScreen"
+              ];
             };
           };
         };
