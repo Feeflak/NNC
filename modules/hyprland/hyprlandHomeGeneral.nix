@@ -86,7 +86,7 @@
 
         "SUPER, H, exec, noctalia msg panel-toggle launcher"
 
-        "Super, G, exec, ghostty"
+        "Super, G, exec, kitty"
         # "Super, H, exec, rofi -show drun"
         "Super, X, exec, hyprlock"
         "Super, V, exec, recording_tool vo"

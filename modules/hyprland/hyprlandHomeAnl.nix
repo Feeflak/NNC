@@ -9,6 +9,9 @@
         grace = 0;
       };
 
+      misc = {
+        vrr = 1;
+      };
       background = [
         {
           path = "/home/f/Walpapers/hyprlock.png";
@@ -104,7 +107,7 @@
         accel_profile = "flat";
       };
       monitor = [
-        "eDP-1, 2880x1920@120, 0x0, 2"
+        "eDP-1, 2880x1920@120, 0x0, 2, vrr, 1"
       ];
     };
   };

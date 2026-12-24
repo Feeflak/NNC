@@ -128,6 +128,10 @@ ffmpeg \
         };
       };
 
+      nix-your-shell = {
+        enable = true;
+        enableFishIntegration = true;
+      };
       starship.enable = true;
       zoxide.enable = true;
     };
