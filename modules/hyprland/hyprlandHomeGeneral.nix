@@ -71,12 +71,16 @@
           "workspaces, 1, 1, ease"
         ];
       };
+      # Suspend on key *release* (+ short delay) so no keys are held when the
+      # system sleeps; otherwise the bind can re-fire on resume and re-suspend.
+      bindr = [
+        "Super Control_L, S, exec, sleep 0.5 && systemctl suspend"
+      ];
       bind = [
         "Super, Space, togglefloating,"
         "Super SHIFT Control_L, Q, exit,"
         "Super SHIFT, C, killactive,"
         "Super Control_L, E, exec,shutdown now"
-        "Super Control_L, S, exec,systemctl suspend"
         "Super SHIFT Control_L, R, exec, reboot"
 
         "SUPER, H, exec, noctalia msg panel-toggle launcher"
