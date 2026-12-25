@@ -35,6 +35,7 @@
         # ocaml
 
         cad
+        freecad
         resolve
         anl
         hyprland

@@ -20,6 +20,7 @@
       modules = with self.nixosModules; [
 
         cad
+        freecad
         ios
         auto_mount
         cs

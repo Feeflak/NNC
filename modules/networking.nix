@@ -8,13 +8,16 @@
     networking.firewall = {
       enable = true;
 
-      interfaces.wlp13s0 = {
+      interfaces = lib.genAttrs [ "wlp13s0" "wlp194s0f0u1i3" ] (_: {
         allowedUDPPorts = [
           67
           53
         ];
-        allowedTCPPorts = [ 53 ];
-      };
+        allowedTCPPorts = [
+          53
+          5173
+        ];
+      });
     };
   };
 }

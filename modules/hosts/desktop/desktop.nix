@@ -34,6 +34,7 @@
         ocaml
 
         cad
+        freecad
         resolve
         desktop
         hyprland
