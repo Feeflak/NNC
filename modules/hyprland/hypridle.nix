@@ -12,7 +12,7 @@
       listener = [
         {
           timeout = 300;
-          on-timeout = "loginctl lock-session";
+          on-timeout = "systemctl suspend";
         }
         {
           timeout = 45; # 2.5min.
